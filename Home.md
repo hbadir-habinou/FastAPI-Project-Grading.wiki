@@ -9,6 +9,20 @@ L'API simule un système de gestion des soumissions de projets étudiants. Pour 
 ### 1.1. Stack Technique Détaillée
 
 Le projet est basé sur l'Option B (Python) :
+## Démarrage du serveur
+
+Après avoir cloné le dépôt :
+
+```bash
+# 1. Installer les dépendances du projet
+pip install -r requirements.txt
+
+# 2. Installer et activer les Git hooks (pre-commit)
+pip install pre-commit
+pre-commit install
+
+# 3. Lancer le serveur FastAPI en mode développement
+uvicorn main:app --reload
 
 ## 2. Architecture de l'API et Gestion des Données
 
