@@ -23,6 +23,7 @@ pre-commit install
 
 # 3. Lancer le serveur FastAPI en mode développement
 uvicorn main:app --reload
+```
 
 ## 2. Architecture de l'API et Gestion des Données
 
